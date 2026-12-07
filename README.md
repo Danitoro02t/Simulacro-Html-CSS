@@ -33,9 +33,12 @@ No hace falta instalar nada: Tailwind y la tipografía se cargan desde internet,
 
 ```
 Simulacro-Html-CSS/
-├── index.html   # Estructura y contenido de la página
-├── style.css    # Variables de color, tipografía y componentes propios
-└── README.md    # Documentación del proyecto
+├── assets/
+│   └── img/
+│       └── nosotros.png   # Ilustración de la sección Nosotros
+├── index.html             # Estructura y contenido de la página
+├── style.css              # Variables de color, tipografía y componentes propios
+└── README.md              # Documentación del proyecto
 ```
 
 ---
@@ -64,7 +67,6 @@ Los colores están definidos como variables CSS en `:root` (`style.css`) y se us
 - Navegación con enlaces de ancla a cada sección: Inicio, Nosotros, Espacios, Preguntas, Opiniones, Precios y Contacto.
 - **Menú móvil sin JavaScript:** un `checkbox` oculto (`peer sr-only`) y un `<label>` con el botón "Menú". Al marcarlo, la clase `peer-checked:flex` muestra la navegación. En pantallas medianas (`md:`) el botón se oculta y el menú se ve siempre en fila.
 - El enlace activo se resalta con la clase `.activo` (color de acento y borde inferior en escritorio).
-- `scroll-smooth` en `<html>` hace que el desplazamiento entre secciones sea suave.
 
 ### 2. Inicio (`<section id="inicio">`)
 
@@ -79,6 +81,31 @@ Es la sección *hero*: presenta en pocos segundos lo que ofrece el coworking y l
   - `method="post"` para que el correo no quede visible en la URL.
   - Diseño responsive: campo y botón uno debajo del otro en móvil (`flex-col`) y en la misma fila desde `sm:` (`sm:flex-row`).
   - Usa los componentes propios `.input` y `.btn` de `style.css`.
+
+### 3. Nosotros (`<section id="nosotros">`)
+
+Cuenta quién es Altura Cowork y qué ofrece, acompañado de una ilustración.
+
+- **Diseño en dos columnas:** `grid` con `md:grid-cols-2`. En móvil el texto y la imagen van uno debajo del otro; desde `md:` quedan lado a lado y centrados verticalmente (`items-center`).
+- **Contenido:** etiqueta `.etiqueta` "Nosotros", título `<h2>` que crece según la pantalla (`text-2xl sm:text-3xl md:text-4xl`) y párrafo en color `--suave` que menciona las tres sedes, el internet de fibra, el café de origen y la comunidad.
+- **Botón "Ver espacios":** enlace `.btn` con un icono de flecha SVG que lleva a la sección `#espacios`.
+- **Imagen:** `assets/img/nosotros.png` con `width` y `height` definidos (evita saltos de diseño mientras carga), texto `alt` descriptivo y esquinas redondeadas (`rounded-2xl`).
+- Espaciado vertical responsive: `py-16 md:py-24`.
+
+### 4. Espacios (`<section id="espacios">`)
+
+Presenta los tipos de plan disponibles para cada tipo de equipo.
+
+- **Diseño en dos columnas:** a la izquierda la etiqueta "Espacios", el título `<h2>` y una breve descripción; a la derecha la lista de planes.
+- **Tarjetas de planes:** cada plan es un `<article class="card">` con un icono SVG dentro de un círculo de color de acento, un título `<h3>` y una descripción corta:
+
+| Plan | Descripción |
+|---|---|
+| Escritorio flexible | Cualquier puesto libre, el día que quieras |
+| Oficina privada | Espacio cerrado para el equipo, con llave y mobiliario incluido |
+| Salas de reunión | Reserva por horas, con pantalla y videollamada listas |
+
+- Las tarjetas se apilan en columna con `flex flex-col gap-4`.
 
 ---
 
@@ -100,7 +127,9 @@ Están dentro de `@layer components`, así las utilidades de Tailwind pueden sob
 
 ## Accesibilidad
 
-- Etiquetas semánticas: `<header>`, `<nav>`, `<main>`, `<section>`, `<form>`.
+- Etiquetas semánticas: `<header>`, `<nav>`, `<main>`, `<section>`, `<form>`, `<article>`.
+- Jerarquía de títulos: un solo `<h1>`, `<h2>` para cada sección y `<h3>` para las tarjetas.
+- Imágenes con texto `alt` descriptivo.
 - `lang="es"` en el documento.
 - Iconos SVG decorativos con `aria-hidden="true"`.
 - Etiquetas `sr-only` para los controles que no tienen texto visible.
@@ -110,5 +139,7 @@ Están dentro de `@layer components`, así las utilidades de Tailwind pueden sob
 
 ## Pendiente
 
-- [ ] Secciones Nosotros, Espacios, Preguntas, Opiniones, Precios y Contacto.
-- [ ] Conectar el formulario a un servicio real (ahora tiene `action="#"`).
+- [x] Sección Nosotros.
+- [x] Sección Espacios.
+- [ ] Secciones Preguntas, Opiniones, Precios y Contacto.
+
