@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Altura Cowork</title>
+  <meta name="description" content="red de espacios de coworking en Medellín.">
+
+  <!-- Tipografía -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Estilos -->
+<link rel="stylesheet" href="./style.css">
+</head>
+<body class="bg-(--fondo) text-(--texto) antialiased">
+
+  <!-- Encabezado -->
+  <header class="border-b border-white/5 bg-(--fondo)">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between px-6 py-4 md:py-0">
+      <a href="#" class="text-xl font-bold text-(--texto) md:text-2xl">
+        Altura <span class="text-xs font-medium text-(--acento)">Cowork</span>
+      </a>
+
+
+      <!-- Menú móvil  -->
+      <input type="checkbox" id="menu-toggle" class="peer sr-only">
+
+      <label for="menu-toggle"
+             class="inline-flex cursor-pointer items-center gap-2 rounded-full border border-(--acento) px-4 py-2 text-sm font-medium text-(--texto) peer-focus-visible:ring-2 peer-focus-visible:ring-(--acento) md:hidden">
+        <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        Menú
+      </label>
+
+      <nav id="menu" class="hidden w-full flex-col pt-2 peer-checked:flex md:flex md:w-auto md:flex-row md:gap-8 md:pt-0">
+        <a href="#inicio" class="nav-link activo">Inicio</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#espacios" class="nav-link">Espacios</a>
+        <a href="#preguntas" class="nav-link">Preguntas</a>
+        <a href="#opiniones" class="nav-link">Opiniones</a>
+        <a href="#precios" class="nav-link">Precios</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+  <html
