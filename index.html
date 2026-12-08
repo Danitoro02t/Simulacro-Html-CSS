@@ -95,14 +95,14 @@
              class="w-full rounded-2xl">
       </div>
     </section>
-  </main>
-  <!--- Espacios --->
-  <section id = "espacios" class="py 16 md:py-24">
-    <div class="mx-auto grid max-w-6x1 items-starts gap-10 px-6 md:grid-cols-2 md:gap-16">
+
+    <!-- Espacios -->
+  <section id="espacios" class="py-16 md:py-24">
+    <div class="mx-auto grid max-w-6xl items-start gap-10 px-6 md:grid-cols-2 md:gap-16">
         <div>
-            <spam class="etiqueta">Espacios</spam>
+            <span class="etiqueta">Espacios</span>
             <h2 class="mt-4 text-2xl font-bold leading-tight text-(--texto) sm:text-3xl md:text-4xl">
-                Planes para cada estapa de tu equipo
+                Planes para cada etapa de tu equipo
             </h2>
             <p class="mt-4 text-sm text-(--suave) md:text-base">
                  Freelancers, startups y equipos remotos ya trabajan con nosotros todos los días.
@@ -138,9 +138,191 @@
           </article>
         </div>
       </div>
-
-    </div>
   </section>
+
+    <!-- Preguntas -->
+    <section id="preguntas" class="py-16 md:py-24">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="text-center">
+          <span class="etiqueta">Preguntas</span>
+          <h2 class="mt-4 text-2xl font-bold leading-tight text-(--texto) sm:text-3xl md:text-4xl">
+            Resolvemos tus dudas
+          </h2>
+        </div>
+        <div class="mx-auto mt-10 grid max-w-4xl items-start gap-4 md:grid-cols-2">
+          <details class="card group p-5 open:border-(--acento)/40">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold text-(--texto) md:text-base [&::-webkit-details-marker]:hidden">
+              ¿Puedo visitar antes de pagar?
+              <svg class="h-5 w-5 shrink-0 text-(--acento) transition group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 text-sm text-(--suave)">Sí. Reserva una visita con tu correo y te mostramos la sede que prefieras, sin compromiso.</p>
+          </details>
+          <details class="card group p-5 open:border-(--acento)/40">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold text-(--texto) md:text-base [&::-webkit-details-marker]:hidden">
+              ¿Qué incluye la membresía?
+              <svg class="h-5 w-5 shrink-0 text-(--acento) transition group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 text-sm text-(--suave)">Internet de fibra, café de origen, zonas comunes y acceso a eventos de la comunidad.</p>
+          </details>
+          <details class="card group p-5 open:border-(--acento)/40">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold text-(--texto) md:text-base [&::-webkit-details-marker]:hidden">
+              ¿Puedo cambiar de plan?
+              <svg class="h-5 w-5 shrink-0 text-(--acento) transition group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 text-sm text-(--suave)">Cuando quieras. El cambio se aplica desde el siguiente mes, sin costos adicionales.</p>
+          </details>
+          <details class="card group p-5 open:border-(--acento)/40">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold text-(--texto) md:text-base [&::-webkit-details-marker]:hidden">
+              ¿Cuál es el horario de las sedes?
+              <svg class="h-5 w-5 shrink-0 text-(--acento) transition group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 text-sm text-(--suave)">De lunes a viernes de 7:00 a. m. a 9:00 p. m. y sábados de 8:00 a. m. a 2:00 p. m.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Opiniones -->
+    <section id="opiniones" class="py-16 md:py-24">
+      <div class="mx-auto max-w-6xl px-6">
+        <span class="etiqueta">Opiniones</span>
+        <h2 class="mt-4 text-2xl font-bold leading-tight text-(--texto) sm:text-3xl md:text-4xl">
+          Lo que dice nuestra comunidad
+        </h2>
+        <div class="mt-10 grid gap-6 md:grid-cols-3">
+          <figure class="card flex flex-col p-6">
+            <svg class="h-8 w-8 text-(--acento)" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h4v4c0 3-1.5 5-4 6l-1-1.5c1.5-.8 2.3-2 2.5-3.5H7V7zm8 0h4v4c0 3-1.5 5-4 6l-1-1.5c1.5-.8 2.3-2 2.5-3.5H15V7z"/></svg>
+            <blockquote class="mt-4 flex-1 text-sm text-(--texto)/90">“Desde que trabajo en Altura soy el doble de productiva. Y el café es buenísimo.”</blockquote>
+            <figcaption class="mt-6 flex items-center gap-3 border-t border-white/5 pt-4">
+              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-(--acento)/15 text-sm font-bold text-(--acento)">LM</span>
+              <span>
+                <span class="block text-sm font-semibold text-(--texto)">Laura Mejía</span>
+                <span class="block text-xs text-(--suave)">Diseñadora freelance</span>
+              </span>
+            </figcaption>
+          </figure>
+          <figure class="card flex flex-col p-6">
+            <svg class="h-8 w-8 text-(--acento)" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h4v4c0 3-1.5 5-4 6l-1-1.5c1.5-.8 2.3-2 2.5-3.5H7V7zm8 0h4v4c0 3-1.5 5-4 6l-1-1.5c1.5-.8 2.3-2 2.5-3.5H15V7z"/></svg>
+            <blockquote class="mt-4 flex-1 text-sm text-(--texto)/90">“Pasamos de tres a doce personas sin cambiar de oficina. Crecieron con nosotros.”</blockquote>
+            <figcaption class="mt-6 flex items-center gap-3 border-t border-white/5 pt-4">
+              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-(--acento)/15 text-sm font-bold text-(--acento)">AC</span>
+              <span>
+                <span class="block text-sm font-semibold text-(--texto)">Andrés Cardona</span>
+                <span class="block text-xs text-(--suave)">CEO de una startup</span>
+              </span>
+            </figcaption>
+          </figure>
+          <figure class="card flex flex-col p-6">
+            <svg class="h-8 w-8 text-(--acento)" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h4v4c0 3-1.5 5-4 6l-1-1.5c1.5-.8 2.3-2 2.5-3.5H7V7zm8 0h4v4c0 3-1.5 5-4 6l-1-1.5c1.5-.8 2.3-2 2.5-3.5H15V7z"/></svg>
+            <blockquote class="mt-4 flex-1 text-sm text-(--texto)/90">“Encontré una comunidad increíble. Ya no trabajo sola desde la casa.”</blockquote>
+            <figcaption class="mt-6 flex items-center gap-3 border-t border-white/5 pt-4">
+              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-(--acento)/15 text-sm font-bold text-(--acento)">SR</span>
+              <span>
+                <span class="block text-sm font-semibold text-(--texto)">Sofía Rendón</span>
+                <span class="block text-xs text-(--suave)">Desarrolladora remota</span>
+              </span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Precios -->
+    <section id="precios" class="py-16 md:py-24">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="text-center">
+          <span class="etiqueta">Precios</span>
+          <h2 class="mt-4 text-2xl font-bold leading-tight text-(--texto) sm:text-3xl md:text-4xl">
+            Elige el plan que se ajusta a ti
+          </h2>
+        </div>
+        <div class="mt-14 grid items-start gap-8 md:grid-cols-3 md:gap-6">
+          <article class="card flex flex-col p-6">
+            <h3 class="text-lg font-semibold text-(--texto)">Flexible</h3>
+            <p class="mt-4">
+              <span class="text-3xl font-bold text-(--texto)">$350.000</span>
+              <span class="text-sm text-(--suave)">COP / mes</span>
+            </p>
+            <ul class="mt-6 flex-1 space-y-3 border-t border-white/5 pt-6 text-sm text-(--suave)">
+              <li class="flex items-start gap-2"><svg class="mt-0.5 h-4 w-4 shrink-0 text-(--acento)" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>10 días al mes</li>
+              <li class="flex items-start gap-2"><svg class="mt-0.5 h-4 w-4 shrink-0 text-(--acento)" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Internet y café incluidos</li>
+              <li class="flex items-start gap-2"><svg class="mt-0.5 h-4 w-4 shrink-0 text-(--acento)" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Acceso a las 3 sedes</li>
+            </ul>
+            <a href="#contacto" class="btn-outline mt-8">Quiero este plan</a>
+          </article>
+          <article class="card relative flex flex-col p-6 ring-2 ring-(--acento) md:-translate-y-4">
+            <span class="absolute -top-3 left-6 rounded-full bg-(--acento) px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-(--fondo)">Más elegido</span>
+            <h3 class="text-lg font-semibold text-(--texto)">Equipo</h3>
+            <p class="mt-4">
+              <span class="text-3xl font-bold text-(--texto)">$1.200.000</span>
+              <span class="text-sm text-(--suave)">COP / mes</span>
+            </p>
+            <ul class="mt-6 flex-1 space-y-3 border-t border-white/5 pt-6 text-sm text-(--suave)">
+              <li class="flex items-start gap-2"><svg class="mt-0.5 h-4 w-4 shrink-0 text-(--acento)" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Oficina privada para 4 personas</li>
+              <li class="flex items-start gap-2"><svg class="mt-0.5 h-4 w-4 shrink-0 text-(--acento)" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>10 horas de sala de reunión</li>
+              <li class="flex items-start gap-2"><svg class="mt-0.5 h-4 w-4 shrink-0 text-(--acento)" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Dirección comercial</li>
+            </ul>
+            <a href="#contacto" class="btn mt-8">Quiero este plan</a>
+          </article>
+          <article class="card flex flex-col p-6">
+            <h3 class="text-lg font-semibold text-(--texto)">Empresa</h3>
+            <p class="mt-4">
+              <span class="text-3xl font-bold text-(--texto)">$2.500.000</span>
+              <span class="text-sm text-(--suave)">COP / mes</span>
+            </p>
+            <ul class="mt-6 flex-1 space-y-3 border-t border-white/5 pt-6 text-sm text-(--suave)">
+              <li class="flex items-start gap-2"><svg class="mt-0.5 h-4 w-4 shrink-0 text-(--acento)" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Piso privado para 10 personas</li>
+              <li class="flex items-start gap-2"><svg class="mt-0.5 h-4 w-4 shrink-0 text-(--acento)" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Salas de reunión ilimitadas</li>
+              <li class="flex items-start gap-2"><svg class="mt-0.5 h-4 w-4 shrink-0 text-(--acento)" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Soporte prioritario</li>
+            </ul>
+            <a href="#contacto" class="btn-outline mt-8">Quiero este plan</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-16 md:py-24">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="flex flex-col gap-8 rounded-3xl border border-(--acento)/20 bg-(--superficie) p-8 md:flex-row md:items-center md:justify-between md:p-12">
+          <div class="max-w-md">
+            <h2 class="text-2xl font-bold leading-tight text-(--texto) md:text-3xl">
+              ¿Quieres conocer <span class="text-(--acento)">Altura</span>?
+            </h2>
+            <p class="mt-3 text-sm text-(--suave) md:text-base">
+              Suscríbete a nuestro boletín y recibe eventos, promociones y novedades de la comunidad.
+            </p>
+          </div>
+          <form action="#" method="post" class="flex w-full flex-col gap-3 sm:flex-row md:max-w-md">
+            <label for="boletin" class="sr-only">Correo electrónico</label>
+            <input id="boletin" name="boletin" type="email" required autocomplete="email"
+                   placeholder="tucorreo@ejemplo.com" class="input sm:flex-1">
+            <button type="submit" class="btn">Suscribirme</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="border-t border-white/5">
+    <div class="mx-auto flex max-w-6xl flex-col gap-6 px-6 py-10 md:flex-row md:items-center md:justify-between">
+      <div>
+        <a href="#inicio" class="text-lg font-bold text-(--texto)">
+          Altura <span class="text-xs font-medium text-(--acento)">Cowork</span>
+        </a>
+        <p class="mt-2 text-xs text-(--suave)">© 2026 Altura Cowork. Todos los derechos reservados.</p>
+      </div>
+      <nav class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-(--suave)">
+        <a href="#nosotros" class="transition hover:text-(--acento)">Nosotros</a>
+        <a href="#espacios" class="transition hover:text-(--acento)">Espacios</a>
+        <a href="#opiniones" class="transition hover:text-(--acento)">Opiniones</a>
+        <a href="#precios" class="transition hover:text-(--acento)">Precios</a>
+      </nav>
+      <a href="#inicio" class="btn-outline self-start md:self-auto">Volver arriba</a>
+    </div>
+  </footer>
 
 </body>
 </html>

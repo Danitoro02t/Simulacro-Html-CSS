@@ -107,6 +107,68 @@ Presenta los tipos de plan disponibles para cada tipo de equipo.
 
 - Las tarjetas se apilan en columna con `flex flex-col gap-4`.
 
+### 5. Preguntas (`<section id="preguntas">`)
+
+Resuelve las dudas más comunes antes de que el visitante tenga que escribir.
+
+- **Acordeón sin JavaScript:** cada pregunta es un `<details>` con su `<summary>`. El navegador abre y cierra la respuesta de forma nativa y accesible con teclado.
+- **Flecha animada:** el `<details>` lleva la clase `group` y el icono SVG usa `group-open:rotate-180`, así la flecha gira cuando la pregunta está abierta.
+- **Marcador oculto:** `list-none` y `[&::-webkit-details-marker]:hidden` quitan el triángulo por defecto del navegador para usar el icono propio.
+- **Estado abierto resaltado:** `open:border-(--acento)/40` pinta el borde de la tarjeta con el color de acento.
+- **Diseño:** una columna en móvil y dos desde `md:` (`md:grid-cols-2`), con `items-start` para que abrir una pregunta no estire a su vecina.
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Puedo visitar antes de pagar? | Sí, se reserva una visita sin compromiso |
+| ¿Qué incluye la membresía? | Internet de fibra, café, zonas comunes y eventos |
+| ¿Puedo cambiar de plan? | Sí, desde el mes siguiente y sin costo |
+| ¿Cuál es el horario de las sedes? | L–V de 7:00 a. m. a 9:00 p. m.; sábados de 8:00 a. m. a 2:00 p. m. |
+
+### 6. Opiniones (`<section id="opiniones">`)
+
+Testimonios de miembros de la comunidad para generar confianza.
+
+- **Etiquetas semánticas:** cada testimonio es un `<figure>` con la cita en `<blockquote>` y el autor en `<figcaption>`.
+- **Tarjetas de igual altura:** `flex flex-col` en la tarjeta y `flex-1` en la cita, así los autores quedan alineados abajo aunque los textos tengan largos distintos.
+- **Avatar con iniciales:** círculo con fondo de acento translúcido (`bg-(--acento)/15`) en lugar de foto.
+- **Diseño:** una columna en móvil y tres desde `md:` (`md:grid-cols-3`).
+
+| Autor | Rol |
+|---|---|
+| Laura Mejía | Diseñadora freelance |
+| Andrés Cardona | CEO de una startup |
+| Sofía Rendón | Desarrolladora remota |
+
+### 7. Precios (`<section id="precios">`)
+
+Compara los tres planes con su precio mensual y lo que incluye cada uno.
+
+- **Tarjetas `<article class="card">`** con título `<h3>`, precio y lista `<ul>` de beneficios con un icono de check SVG.
+- **Plan destacado:** el plan *Equipo* tiene un anillo de acento (`ring-2 ring-(--acento)`), la insignia "Más elegido" posicionada con `absolute -top-3` y sube un poco en escritorio (`md:-translate-y-4`). Su botón es `.btn` (relleno), mientras que los otros usan `.btn-outline`.
+- **Botones al final:** `flex-1` en la lista empuja el botón al fondo de la tarjeta.
+- Todos los botones llevan a `#contacto`.
+
+| Plan | Precio | Incluye |
+|---|---|---|
+| Flexible | $350.000 COP / mes | 10 días al mes, internet y café, acceso a las 3 sedes |
+| Equipo | $1.200.000 COP / mes | Oficina privada para 4, 10 h de sala de reunión, dirección comercial |
+| Empresa | $2.500.000 COP / mes | Piso privado para 10, salas ilimitadas, soporte prioritario |
+
+### 8. Contacto (`<section id="contacto">`)
+
+Llamado a la acción final para suscribirse al boletín.
+
+- **Bloque destacado:** caja con `rounded-3xl`, fondo `--superficie` y borde de acento translúcido (`border-(--acento)/20`).
+- **Diseño:** texto y formulario apilados en móvil y lado a lado desde `md:` (`md:flex-row md:justify-between`).
+- **Formulario:** misma estructura accesible que el de Inicio: `type="email"`, `required`, `autocomplete="email"`, `<label class="sr-only">` conectado con `for="boletin"` y `method="post"`.
+
+### 9. Pie de página (`<footer>`)
+
+- Logo que regresa a `#inicio` y texto de derechos reservados.
+- Navegación secundaria con enlaces a Nosotros, Espacios, Opiniones y Precios, con hover en color de acento.
+- Botón `.btn-outline` "Volver arriba".
+- Se apila en móvil y queda en una fila desde `md:`.
+
 ---
 
 ## Componentes propios (`style.css`)
@@ -116,9 +178,8 @@ Están dentro de `@layer components`, así las utilidades de Tailwind pueden sob
 | Clase | Descripción |
 |---|---|
 | `.nav-link` | Enlace de la navegación superior, con hover y estado `.activo` |
-| `.side-link` | Enlace de navegación lateral |
 | `.etiqueta` | Etiqueta pequeña en mayúsculas con fondo de acento translúcido |
-| `.card` | Tarjeta con bordes redondeados, fondo `--superficie` y sombra |
+| `.card` | Tarjeta con bordes redondeados, borde sutil y fondo `--superficie` |
 | `.input` | Campo de texto redondeado con borde de acento al enfocarlo |
 | `.btn` | Botón principal con fondo de acento |
 | `.btn-outline` | Botón secundario con solo borde, que se rellena al pasar el mouse |
@@ -127,7 +188,7 @@ Están dentro de `@layer components`, así las utilidades de Tailwind pueden sob
 
 ## Accesibilidad
 
-- Etiquetas semánticas: `<header>`, `<nav>`, `<main>`, `<section>`, `<form>`, `<article>`.
+- Etiquetas semánticas: `<header>`, `<nav>`, `<main>`, `<section>`, `<form>`, `<article>`, `<figure>`, `<blockquote>`, `<details>` y `<footer>`.
 - Jerarquía de títulos: un solo `<h1>`, `<h2>` para cada sección y `<h3>` para las tarjetas.
 - Imágenes con texto `alt` descriptivo.
 - `lang="es"` en el documento.
@@ -137,9 +198,10 @@ Están dentro de `@layer components`, así las utilidades de Tailwind pueden sob
 
 ---
 
-## Pendiente
+## Progreso
 
 - [x] Sección Nosotros.
 - [x] Sección Espacios.
-- [ ] Secciones Preguntas, Opiniones, Precios y Contacto.
+- [x] Secciones Preguntas, Opiniones, Precios y Contacto.
+- [x] Pie de página.
 
